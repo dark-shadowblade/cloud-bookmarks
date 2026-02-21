@@ -100,7 +100,7 @@ const headers = TOKEN ? {
 let ALL = [];
 let VIEW = [];
 
-fetch(`https://api.github.com/repos/${OWNER}/${REPO}/issues?per_page=100`, { headers })
+fetch(`https://api.github.com/repos/${OWNER}/${REPO}/issues?per_page=100`)
   .then(res => res.json())
   .then(data => {
     const map = new Map();
